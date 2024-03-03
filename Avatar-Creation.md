@@ -64,6 +64,8 @@ Remember you can disable self-collision or enable/disable collision with specifi
 It's possible you may have more blue colliders if your avatar has other VRC Contact Receivers.  
 Move around and ensure your colliders move with you properly. Once you are happy, go ahead and upload. 
 
+![image](https://github.com/TahvoDev/AXHaptics/assets/100007692/0d35ccc8-cccc-464a-9583-80be84c72f2a)
+![image](https://github.com/TahvoDev/AXHaptics/assets/100007692/30855d35-6879-4934-aeb5-80df05f15e0c)
 
 
 # VRCFury Error

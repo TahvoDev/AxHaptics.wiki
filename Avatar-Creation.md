@@ -44,6 +44,8 @@ For more information see here: https://creators.vrchat.com/avatars/avatar-dynami
 - Work on one side of the body first, then copy your values over to the other side and invert the sign on the X coordinate. 
 
 Adjusted Colliders 
+![image](https://github.com/TahvoDev/AXHaptics/assets/100007692/ddaf5d4f-fc03-4f6c-b0da-0275e3c4efe6)  
+
 # 6. (OPTIONAL/EXPERIMENTAL) Proximity Colliders 
 Still a WIP. Changes the parameter to scale haptic intensity based on how close the contact is to the center of your receiver. 
 Change "Receiver Type" to Proximity. Change "Touched" to "Proximity" in the Parameter 

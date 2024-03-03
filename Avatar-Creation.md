@@ -17,6 +17,8 @@ Enable VRCFury through the VRCCC Package Manager
 # 3. Load VRCHAT Avatar and Import Prefab  
 [Download Latest Prefab](https://github.com/TahvoDev/AXHaptics/releases/download/latest/AXHaptics.unitypackage)   
 Drag and drop prefab into assets and import.  
+![image](https://github.com/TahvoDev/AXHaptics/assets/100007692/9c954146-5370-439b-9075-2a8784a27834)
+
 Drag AXHaptics prefab into scene at 0,0,0 (the center of your avatar). To see the blue capsules, enable "gizmos" visibility.  
 ![image](https://github.com/TahvoDev/AXHaptics/assets/100007692/7c7456ef-0ba2-4a50-bb75-64715cda52ee)  
 

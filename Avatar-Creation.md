@@ -36,7 +36,7 @@ Each component inside AxHaptics should have a VRC Contact Receiver and VRCFury A
 
 # 5. Scale/Position Colliders
 The capsules are likely not in alignment with the body yet. Each capsule is a VRC Contact Receiver. Think of these like hitboxes for your trackers. 
-Edit the radius position of each one until you are happy with how they are placed on your avatar.  
+Edit the radius/position of each one until you are happy with how they are placed on your avatar.  
 ![image](https://github.com/TahvoDev/AXHaptics/assets/100007692/20e54414-7145-4caa-8a9b-139e31cef846)  
  
 Just keep in mind they are set to attach to the bone in the "Link To (Avatar)" Armature Link, so they will follow that part of the body.  

@@ -14,6 +14,10 @@ Unity, VRCHAT Creator Companion + VRCHAT SDK, and a **humanoid** VRCHAT Avatar
 Enable VRCFury through the VRCCC Package Manager
 ![image](https://github.com/TahvoDev/AXHaptics/assets/100007692/f68749f8-7232-4108-b359-177c5f4c6c27)  
 
+![image](https://github.com/TahvoDev/AXHaptics/assets/100007692/e4b14e17-ba62-40dd-8076-1d2af2d3c232)
+
+
+From: https://vrcfury.com/download
 # 3. Load VRCHAT Avatar and Import Prefab  
 [Download Latest Prefab](https://github.com/TahvoDev/AXHaptics/releases/download/latest/AXHaptics.unitypackage)   
 Drag and drop prefab into assets and import.  
